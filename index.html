@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星界电竞 X NEW STAR - 专业陪玩团队 | 让游戏更有趣</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="星界电竞X NEW STAR专业陪玩团队，提供高质量游戏陪伴服务。专业·友善·靠谱，让您的游戏体验更加精彩！">
+    <meta name="keywords" content="陪玩,电竞陪玩,游戏陪玩,英雄联盟陪玩,王者荣耀陪玩,专业陪玩团队">
+    <meta name="author" content="星界电竞 X NEW STAR">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="星界电竞 X NEW STAR - 专业陪玩团队">
+    <meta property="og:description" content="专业陪玩团队，提供高质量游戏陪伴服务。让游戏更有趣！">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="星界电竞 X NEW STAR - 专业陪玩团队">
+    <meta name="twitter:description" content="专业陪玩团队，提供高质量游戏陪伴服务。让游戏更有趣！">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="app.js" as="script">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Logo背景Pattern -->
+    <div class="logo-pattern"></div>
+    
+    <div class="stars"></div>
+    
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1 class="brand-text">电竞陪玩工作室</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-item active">首页</a>
+                <a href="#players" class="nav-item">陪玩师</a>
+                <a href="#contact" class="nav-item">联系我们</a>
+                <a href="admin.html" class="nav-item nav-admin">管理后台</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text" data-text="星界电竞 X NEW STAR">星界电竞 X NEW STAR</span>
+                <span class="hero-subtitle">让游戏更有趣</span>
+            </h1>
+            <p class="hero-description">
+                我们拥有专业的陪玩团队，为您提供高质量的游戏陪伴服务
+            </p>
+            <a href="#players" class="hero-btn">
+                <span>查看陪玩师</span>
+                <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </a>
+        </div>
+        
+        <!-- 增强的装饰元素 -->
+        <div class="hero-decoration">
+            <!-- 游戏主题装饰卡片 -->
+            <div class="floating-card game-card-1">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <div class="game-icon">🎮</div>
+                    <div class="card-line"></div>
+                    <div class="card-line short"></div>
+                </div>
+            </div>
+            
+            <div class="floating-card game-card-2">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <div class="game-icon">🏆</div>
+                    <div class="card-line"></div>
+                    <div class="card-line short"></div>
+                </div>
+            </div>
+            
+            <div class="floating-card game-card-3">
+                <div class="card-glow"></div>
+                <div class="card-content">
+                    <div class="game-icon">⚡</div>
+                    <div class="card-line"></div>
+                    <div class="card-line short"></div>
+                </div>
+            </div>
+            
+            <!-- 光圈装饰 -->
+            <div class="light-circle circle-1"></div>
+            <div class="light-circle circle-2"></div>
+            <div class="light-circle circle-3"></div>
+        </div>
+        
+        <!-- 粒子效果容器 -->
+        <div id="particles-container"></div>
+    </section>
+
+    <!-- 陪玩师展示区 -->
+    <section id="players" class="players-section">
+        <div class="section-header">
+            <h2 class="section-title">我们的陪玩师</h2>
+            <p class="section-subtitle">专业 · 友善 · 靠谱</p>
+        </div>
+        <div id="playersGrid" class="players-grid">
+            <!-- 陪玩师卡片将通过 JavaScript 动态生成 -->
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-content">
+                <h2 class="contact-title">联系我们</h2>
+                <p class="contact-description">扫码添加好友，立即开始愉快的游戏之旅</p>
+                <div class="contact-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <div class="feature-text">快速响应</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎮</div>
+                        <div class="feature-text">专业服务</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">💯</div>
+                        <div class="feature-text">诚信保障</div>
+                    </div>
+                </div>
+            </div>
+            <div class="qr-code-wrapper">
+                <div class="qr-code-card">
+                    <img src="https://via.placeholder.com/200x200?text=QR+Code" alt="联系二维码" class="qr-code">
+                    <p class="qr-code-tip">微信扫一扫</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">&copy; 2025 星界电竞 X NEW STAR | 专业服务 诚信第一</p>
+        </div>
+    </footer>
+
+    <!-- 滚动进度条 -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+    
+    <!-- 回到顶部按钮 -->
+    <button id="back-to-top" class="back-to-top" aria-label="回到顶部">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 15L5 10M10 15L15 10M10 15V5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
